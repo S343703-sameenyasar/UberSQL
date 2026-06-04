@@ -2,6 +2,8 @@ SELECT * FROM drivers d;
 
 SELECT * FROM users u ;
 
+SELECT * FROM paymants;
+
 SELECT * FROM cancellations c  ;
 
 SELECT * FROM trips t ;
